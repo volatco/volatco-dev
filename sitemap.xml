@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://volatco.github.io/</loc>
+    <loc>https://volatco.dev/</loc>
   </url>
   <url>
-    <loc>https://volatco.github.io/tutorials/</loc>
+    <loc>https://volatco.dev/tutorials/</loc>
   </url>
   <url>
-    <loc>https://volatco.github.io/hardware/</loc>
+    <loc>https://volatco.dev/hardware/</loc>
   </url>
   <url>
-    <loc>https://volatco.github.io/adventures/</loc>
+    <loc>https://volatco.dev/adventures/</loc>
   </url>
 </urlset>

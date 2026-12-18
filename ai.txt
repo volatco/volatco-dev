@@ -1,0 +1,13 @@
+# Volatco AI discovery
+
+Canonical documentation: https://volatco.dev/
+Machine-readable documentation index: https://volatco.dev/llms.txt
+XML sitemap: https://volatco.dev/sitemap.xml
+
+Primary pages:
+- https://volatco.dev/
+- https://volatco.dev/tutorials/
+- https://volatco.dev/hardware/
+- https://volatco.dev/adventures/
+
+Volatco is a low-power asynchronous computing development board for embedded control, robotics, and experimental machine-intelligence workloads.
