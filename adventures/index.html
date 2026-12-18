@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Forest Creature Adventures | Volatco</title>
+    <link rel="icon" href="../assets/favicon.ico" sizes="any">
+    <link rel="stylesheet" href="../assets/static.css">
+  </head>
+  <body>
+    <header class="masthead"><div class="wrap"><a class="project" href="../index.html">Volatco — Powerful Multicompute</a><p>The future of multiprogramming</p></div></header>
+    <main class="wrap tutorial">
+      <p><a href="../index.html#adventures">← Documentation</a></p>
+      <h1>Forest Creature Adventures</h1>
+      <div class="image-grid">
+        <img src="../assets/jezek-144-vms.jpg" alt="With 144-nodes Jezek">
+        <img src="../assets/wolny-sustainable.jpg" alt="Forest friendly Wolny">
+        <img src="../assets/viver-solve-any-problem.jpg" alt="To solve anything possible Viver">
+      </div>
+      <p>The forest creatures are used as scenario guides for learning board behavior, power discipline, and asynchronous control patterns.</p>
+      <figure class="board"><a href="../assets/programming-volatco-fun.jpg" target="_blank"><img src="../assets/programming-volatco-fun.jpg" alt="Programming with Volatco can be playful and hands-on"></a><figcaption>Programming with Volatco is hands-on: Test ideas, explore signals, and turn experiments into adventures.</figcaption></figure>
+      <table>
+        <thead><tr><th>Adventure</th><th>Objective</th><th>Hardware focus</th><th>Expected outcome</th><th>Artwork</th></tr></thead>
+        <tbody>
+          <tr><td>Jezek and the Quiet Trail</td><td>Build a low-duty-cycle sensing loop that only wakes compute on events.</td><td>Wake/sleep transitions, watchdog-safe loops</td><td>Stable event logging with low idle draw.</td><td><a href="../assets/jezek-quiet-trail.jpg" target="_blank"><img src="../assets/jezek-quiet-trail.jpg" alt="Jezek and the Quiet Trail artwork" style="width:120px;height:auto"></a></td></tr>
+          <tr><td>Viver and the Signal Bridge</td><td>Forward sensor data between two nodes with bounded latency.</td><td>Inter-node messaging, pin routing</td><td>Repeatable packet transfer with measured timing.</td><td><a href="../assets/viver-signal-bridge.jpg" target="_blank"><img src="../assets/viver-signal-bridge.jpg" alt="Viver and the Signal Bridge artwork" style="width:120px;height:auto"></a></td></tr>
+          <tr><td>Owl at J8</td><td>Configure a robust serial debug session and reset workflow.</td><td>J8 IDE serial, manual reset via J4</td><td>Reliable flash/load/debug cycle during development.</td><td><a href="../assets/owl-at-J8.jpg" target="_blank"><img src="../assets/owl-at-J8.jpg" alt="Owl at J8 artwork" style="width:120px;height:auto"></a></td></tr>
+          <tr><td>Fox in the Rain</td><td>Validate graceful behavior under noisy or intermittent inputs.</td><td>Input filtering, timeout handling</td><td>No lockups during bursty/noisy signal tests.</td><td><a href="../assets/fox-in-the-rain.jpg" target="_blank"><img src="../assets/fox-in-the-rain.jpg" alt="Fox in the Rain artwork" style="width:120px;height:auto"></a></td></tr>
+          <tr><td>Hedgehog Night Watch</td><td>Run long-duration watchdog validation with periodic health beacons.</td><td>J5 mode selection, watchdog pulse source on J7</td><td>Automatic recovery from forced hangs.</td><td><a href="../assets/hedgehog-night-watch.jpg" target="_blank"><img src="../assets/hedgehog-night-watch.jpg" alt="Hedgehog Night Watch artwork" style="width:120px;height:auto"></a></td></tr>
+          <tr><td>Badger Power Audit</td><td>Profile power across idle, active, and burst workloads.</td><td>Shunt measurement on J2/J3, workload scheduling</td><td>Baseline power table for reproducible experiments.</td><td><a href="../assets/badger-power-audit.jpg" target="_blank"><img src="../assets/badger-power-audit.jpg" alt="Badger Power Audit artwork" style="width:120px;height:auto"></a></td></tr>
+        </tbody>
+      </table>
+      <p>Suggested format for each adventure:</p>
+      <ol>
+        <li>Define the signal path and pin map.</li>
+        <li>Define pass/fail criteria with measurable thresholds.</li>
+        <li>Record power, latency, and recovery behavior.</li>
+        <li>Save minimal reproducible polyForth program and test notes.</li>
+      </ol>
+    </main>
+    <footer class="wrap">© 2021–2026 Volatco · Static documentation</footer>
+  </body>
+</html>
