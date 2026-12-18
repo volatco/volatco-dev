@@ -1,0 +1,15 @@
+# Volatco Documentation
+
+Volatco is a low-power asynchronous computing development board for embedded control, robotics, and experimental machine-intelligence workloads.
+
+## Documentation
+
+- [Documentation home](https://volatco.github.io/): platform overview, specifications, system modules, and pin-set summary.
+- [Tutorials](https://volatco.github.io/pages/tutorials/): a practical starting path for using Volatco.
+- [Hardware reference](https://volatco.github.io/pages/hardware/): board components and J1–J13 headers in board order.
+- [Forest Creature Adventures](https://volatco.github.io/pages/adventures/): scenario-based exercises for asynchronous control, signal paths, and power behavior.
+
+## Important notes
+
+- Hardware images are reference material; select thumbnails to view their full-size source files.
+- This documentation is a static site with no application runtime or user accounts.
