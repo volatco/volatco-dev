@@ -2,15 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://volatco.dev/</loc>
-  </url>
+  <lastmod>2027-01-02</lastmod></url>
   <url>
     <loc>https://volatco.dev/tutorials/</loc>
-  </url>
+  <lastmod>2027-01-02</lastmod></url>
   <url>
     <loc>https://volatco.dev/hardware/</loc>
-  </url>
+  <lastmod>2027-01-02</lastmod></url>
   <url>
     <loc>https://volatco.dev/adventures/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
 </urlset>
